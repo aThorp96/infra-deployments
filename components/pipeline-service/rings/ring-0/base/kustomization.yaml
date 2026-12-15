@@ -77,11 +77,9 @@ patches:
       # logging plugin api url and db env are not in dev (unknown why)
       # note: all env here are `0` because the remove acts as a "pop"
       - op: remove
-        path: /spec/result/options/deployments/tekton-results-api/spec/template/spec/containers/0/env/0
+        path: /spec/result/options/deployments/tekton-results-api/spec/template/spec/containers/0/env/1
       - op: remove
-        path: /spec/result/options/deployments/tekton-results-api/spec/template/spec/containers/0/env/0
-      - op: remove
-        path: /spec/result/options/deployments/tekton-results-api/spec/template/spec/containers/0/env/0
+        path: /spec/result/options/deployments/tekton-results-api/spec/template/spec/containers/0/env/1
       # adjust store dealine
       - op: replace
         path: /spec/result/options/deployments/tekton-results-watcher/spec/template/spec/containers/0/args/0
